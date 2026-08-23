@@ -1,0 +1,19 @@
+﻿# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# local secrets & state
+keys/
+*.db
+*.db-journal
+*.zv
+*.key
+*.pub
+
+# editor noise
+.vscode/
+.idea/
+.DS_Store
